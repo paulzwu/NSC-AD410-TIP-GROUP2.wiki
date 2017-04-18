@@ -6,6 +6,8 @@
 
 [Site Mind Map](https://drive.google.com/file/d/0ByBCEYK0gGHPMHFTRHpZMVYzQ0E/view?usp=sharing)
 
+[User Story Q&A - Kari's Notes](https://docs.google.com/document/d/1b_4gQMmlkBCDmzyVJWeC-JOqQjLEsQzyq389bv9YrgE/edit?usp=sharing)
+
 ## Google Drive Documents:
 
 [User Stories](https://docs.google.com/document/d/1zHoBr47bgIcofwMuX_cDpnHuOe4CXdSrsPLV-vxLYPg/edit?usp=sharing)
